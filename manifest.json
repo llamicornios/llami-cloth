@@ -2,6 +2,17 @@
   "brand": "Llami Cloth",
   "ediciones": [
     {
+      "edicion": 124,
+      "fecha_corta": "18.12.2026",
+      "fecha_larga": "Viernes · 18.12.2026 · 8:30 AM Lima",
+      "generado": "2026-12-18T08:33:13",
+      "html": "ediciones/2026-12-18_124.html",
+      "numero": "#124",
+      "slug": "2026-12-18_124",
+      "source_file": "/home/llamiclaw/briefs/historial/2026-12-18_124.json",
+      "tendencias": 6
+    },
+    {
       "edicion": 123,
       "fecha_corta": "17.12.2026",
       "fecha_larga": "Jueves · 17.12.2026 · 8:30 AM Lima",
@@ -1356,6 +1367,6 @@
     }
   ],
   "source_dir": "/home/llamiclaw/briefs/historial",
-  "total_ediciones": 123,
-  "total_tendencias": 724
+  "total_ediciones": 124,
+  "total_tendencias": 730
 }
