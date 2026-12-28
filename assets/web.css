@@ -1,0 +1,71 @@
+@font-face{font-family:"Hijos del Sol";src:url("fonts/HijosDelSol-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Source Code Pro";src:url("fonts/SCP-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Code Pro";src:url("fonts/SCP-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#000;--surface:#100e0c;--text:#f5f1e8;--muted:#b9b2a6;--menta:#3cc7ab;--fucsia:#ff5fb4;--line:#2e2a25;
+--display:"Hijos del Sol",Impact,"Arial Black",sans-serif;--body:"Source Code Pro",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{color-scheme:dark;background:var(--bg);color:var(--text);font:15px/1.6 var(--body);-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:860px;padding:0 16px;overflow-wrap:break-word}
+a{color:var(--menta);text-underline-offset:.2em}
+a:hover{color:var(--fucsia)}
+:focus-visible{outline:3px solid var(--menta);outline-offset:3px}
+::selection{background:var(--fucsia);color:#000}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;top:-9rem}.skip:focus{top:8px;background:var(--bg);padding:8px;z-index:5}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);min-height:56px}
+.brand{font:22px var(--display);color:var(--text);text-decoration:none}
+.top nav{display:flex;gap:8px}
+.top a,footer a,.edn a,.pager a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+.intro{padding:40px 0 16px}
+.intro h1{font-size:clamp(32px,8vw,56px)}
+.intro p{color:var(--muted);margin:12px 0 0;max-width:52ch}
+.filters{min-width:0;position:sticky;top:0;z-index:3;background:var(--bg);border:0;border-bottom:1px solid var(--line);margin:0;padding:8px 0;display:flex;gap:8px;overflow-x:auto}
+.filters input{position:absolute;opacity:0;width:1px;height:1px}
+.filters label{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.filters input:checked+label{background:var(--text);color:#000;border-color:var(--text)}
+.filters input:focus-visible+label{outline:3px solid var(--menta);outline-offset:-3px}
+.thread{position:relative;padding-left:24px}
+.thread>i{position:absolute;left:4px;top:48px;bottom:0;width:2px;transform-origin:top;background:repeating-linear-gradient(var(--fucsia) 0 10px,transparent 10px 16px)}
+.day{padding-top:40px}
+.day>header{position:relative}
+.day>header::before{content:"";position:absolute;left:-25px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--fucsia)}
+.day h1,.day h2{font-size:clamp(22px,5.5vw,32px)}
+.edn{color:var(--muted);font-size:13px;margin:4px 0 0;display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}
+.resumen{font-size:17px;max-width:62ch}
+.calma{background:var(--surface);padding:12px;border-radius:12px}
+.item{padding:24px 0;border-top:1px solid var(--line);max-width:68ch;content-visibility:auto;contain-intrinsic-size:auto 320px}
+.item h3{font-size:19px;margin-bottom:8px}
+.item.lead h3{font-size:clamp(22px,5.5vw,32px)}
+.item p{margin:8px 0 0}
+.meta{display:flex;flex-wrap:wrap;column-gap:16px;color:var(--muted);font-size:13px;margin:0 0 8px!important}
+.dato{font-weight:600;color:var(--fucsia)}
+.why{color:var(--muted)}.why b,.note b{color:var(--text);font-weight:600}
+.src{font-size:13px}.src a{display:inline-block;padding:10px 0}
+.note{background:var(--surface);border-radius:12px;padding:8px 16px;max-width:68ch}
+.note p{margin:12px 0}
+.note a{display:inline-block;padding:10px 0}
+.accion b{display:block;color:var(--fucsia)}
+.director{color:var(--muted)}
+.vacio{display:none;padding:40px 0;color:var(--muted)}
+.hint{color:var(--muted);font-size:13px;margin:24px 0 0}
+.archive{padding:64px 0 0}
+.archive h2{font-size:32px;margin-bottom:16px}
+.buscar label{display:block;color:var(--muted);font-size:13px}
+.buscar input{width:100%;min-height:44px;padding:0 12px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit}
+.archive li[hidden]{display:none}
+.item h2{font-size:22px}
+.archive details{border-top:1px solid var(--line)}
+.archive summary{cursor:pointer;min-height:48px;display:list-item;padding:12px 0;font-weight:600}
+.archive summary span{color:var(--muted);font-weight:400;font-size:13px;margin-left:8px}
+.archive ol{list-style:none;padding:0;margin:0 0 16px}
+.archive li a{display:grid;grid-template-columns:3ch 1fr;gap:12px;padding:10px 0;color:var(--text);text-decoration:none;min-height:44px}
+.archive li a:hover{color:var(--menta)}
+.archive time{color:var(--muted);font-variant-numeric:tabular-nums}
+.pager{display:flex;justify-content:space-between;gap:16px;padding-top:40px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:13px}
+footer a{margin-right:8px}
+@media(min-width:720px){html{font-size:16px}body{padding:0 32px}.thread{padding-left:40px}.thread>i{left:8px}.day>header::before{left:-37px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{.filters,.top nav,.thread>i{display:none}}
+body:has(#f-herramienta:checked) .item:not([data-tipo="herramienta"]),body:has(#f-herramienta:checked) .note,body:has(#f-herramienta:checked) .day:not(:has([data-tipo="herramienta"])){display:none}body:has(#f-herramienta:checked) main:not(:has([data-tipo="herramienta"])) .vacio{display:block}body:has(#f-inspiracion:checked) .item:not([data-tipo="inspiracion"]),body:has(#f-inspiracion:checked) .note,body:has(#f-inspiracion:checked) .day:not(:has([data-tipo="inspiracion"])){display:none}body:has(#f-inspiracion:checked) main:not(:has([data-tipo="inspiracion"])) .vacio{display:block}body:has(#f-industria:checked) .item:not([data-tipo="industria"]),body:has(#f-industria:checked) .note,body:has(#f-industria:checked) .day:not(:has([data-tipo="industria"])){display:none}body:has(#f-industria:checked) main:not(:has([data-tipo="industria"])) .vacio{display:block}body:has(#f-aprendizaje:checked) .item:not([data-tipo="aprendizaje"]),body:has(#f-aprendizaje:checked) .note,body:has(#f-aprendizaje:checked) .day:not(:has([data-tipo="aprendizaje"])){display:none}body:has(#f-aprendizaje:checked) main:not(:has([data-tipo="aprendizaje"])) .vacio{display:block}

@@ -1,116 +1,39 @@
 ---
-version: alpha
+version: 2
 name: Llami Cloth
-description: Micro-revista fashion-tech peruana — editorial textil sobre fondo negro, kawaii medido, acentos fucsia/menta accesibles.
+description: Diario de tendencias cosido por un hilo. Fondo negro, texto crema, fucsia y menta.
 colors:
   bg: "#000000"
-  ink: "#333333"
-  ink-soft: "#6B645A"
-  card: "#FFFFFF"
-  border: "#0E9F83"
-  menta: "#0E9F83"
-  menta-deep: "#0B7E68"
-  menta-soft: "#DFF7F1"
-  fucsia: "#E11D8E"
-  fucsia-deep: "#B3126F"
-  fucsia-soft: "#FDE4F1"
-  hero-text: "#F5F1E8"
-  link: "#B3126F"
+  surface: "#100E0C"
+  text: "#F5F1E8"      # 18.6:1 sobre bg
+  muted: "#B9B2A6"     # 10:1
+  menta: "#3CC7AB"     # 9.9:1, enlaces
+  fucsia: "#FF5FB4"    # 7.4:1, hilo y selección
+  line: "#2E2A25"
 typography:
-  display-h1:
-    fontFamily: Space Grotesk
-    fontSize: 7.6rem
-    fontWeight: 700
-    lineHeight: 1.08
-    letterSpacing: "-0.04em"
-  display-h2:
-    fontFamily: Space Grotesk
-    fontSize: 3rem
-    fontWeight: 700
-    lineHeight: 1.08
-    letterSpacing: "-0.03em"
-  card-title:
-    fontFamily: Space Grotesk
-    fontSize: 2rem
-    fontWeight: 700
-    lineHeight: 1.08
-    letterSpacing: "-0.02em"
-  body:
-    fontFamily: Roboto
-    fontSize: 1rem
-    fontWeight: 400
-    lineHeight: 1.6
-  meta:
-    fontFamily: Roboto
-    fontSize: 0.84rem
-    fontWeight: 700
-    letterSpacing: "0.08em"
-rounded:
-  sm: 10px
-  lg: 999px
-  card: 22px
-spacing:
-  sm: 8px
-  md: 16px
-  lg: 24px
-  xl: 40px
-components:
-  button-primary:
-    backgroundColor: "{colors.fucsia-deep}"
-    textColor: "#FFFFFF"
-    rounded: "{rounded.lg}"
-    height: 44px
-    padding: 12px
-  button-primary-hover:
-    backgroundColor: "{colors.menta-deep}"
-    textColor: "#FFFFFF"
-  card:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.card}"
-  card-title:
-    textColor: "{colors.fucsia-deep}"
-    typography: "{typography.card-title}"
+  display: "Hijos del Sol"
+  body: "Source Code Pro"
+  scale: [13px, 15px, 17px, 22px, 32px, 56px]
+spacing: [4px, 8px, 12px, 16px, 24px, 40px, 64px]
+rounded: { control: 8px, card: 12px }
 ---
 
-# Llami Cloth
+# Dirección
 
-## Overview
+- **Producto:** archivo diario de noticias de moda + IA para un diseñador y docente en Lima.
+- **Carácter:** textil, de cuaderno de trabajo, directo.
+- **Mundo:** taller de costura: tela negra, tiza, hilo.
 
-"llama + tela": la marca de briefs de tendencias moda+IA que Llami Cloth
-publica cada mañana. El sitio es su archivo público: fondo negro editorial,
-cards tipo ficha textil (pespunte punteado), acentos fucsia/menta y kawaii
-medido — cero decoración gratuita.
+## Componentes
+`day` (fecha + nudo), `item` (marcas, título, texto, fuente), `filters` (radios como fichas),
+`note` (acción, recurrentes, señal débil), `archive` (meses plegables).
 
-## Colors
+## Firma única
+El **hilo**: una puntada fucsia vertical que cose los días, con un nudo por fecha. Se "cose" al bajar
+(GSAP ScrollTrigger). Nada más se anima. Con `prefers-reduced-motion` o sin JS sale cosido entero.
 
-- **bg (#000000):** fondo editorial. Todo el contenido vive sobre negro.
-- **hero-text (#F5F1E8):** texto principal sobre negro.
-- **fucsia-deep (#B3126F):** el acento que siempre cumple WCAG AA (6.5:1)
-  sobre blanco — se usa para títulos e interacción.
-- **menta (#0E9F83) / menta-deep (#0B7E68):** acento secundario (textura,
-  pisos, hover verde).
-- **card (#FFFFFF) + ink (#333333):** superficies de contenido legibles.
-
-## Typography
-
-- **Display (Space Grotesk)** para h1, h2, títulos de card y marca: gesto
-  fashion-tech, tracking moderado.
-- **Roboto** para el cuerpo: continuidad con el PDF del brief diario.
-
-## Components
-
-- `button-primary`: fucsia-deep, 44px de alto, pill (radio 999px) — el único
-  CTA de alta énfasis.
-- `card`: blanca, borde menta, radio 22px. Las cards secundarias llevan borde
-  **de pespunte (dashed)** como costura; la tendencia principal es sólida
-  fucsia-deep.
-- Títulos de card en `fucsia-deep` (siempre AA sobre blanco).
-
-## Do's and Don'ts
-
-- **Sí:** fondo negro; fucsia-deep para texto sobre blanco; pespunte/textura
-  textil sutil; Space Grotesk en títulos; kawaii medido.
-- **No:** texto fucsia claro (#E11D8E) sobre blanco (falla AA 4.5:1);
-  glassmorphism; gradientes agresivos; decoración textil excesiva; emoji
-  decorativo.
+## Reglas
+- Sí: jerarquía por fecha, filetes finos, una columna de lectura (máx. 68ch).
+- No: tarjetas blancas, sombras, degradados, píldoras decorativas, mayúsculas espaciadas.
+- Los emoji 🛠 💡 📊 🎓 🆕 📚 son la única excepción: son la leyenda de tipo y frescura que pidió Kioshi,
+  siempre con texto al lado o etiqueta accesible.
