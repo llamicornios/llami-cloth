@@ -1,9 +1,20 @@
 {
   "brand": "Llami Cloth",
   "source_dir": "/home/llamiclaw/briefs/historial",
-  "total_ediciones": 137,
-  "total_tendencias": 808,
+  "total_ediciones": 138,
+  "total_tendencias": 815,
   "ediciones": [
+    {
+      "edicion": 138,
+      "numero": "#138",
+      "slug": "2027-01-01_138",
+      "fecha_corta": "01.01.2027",
+      "fecha_larga": "Viernes · 01.01.2027 · 8:30 Lima",
+      "generado": "2027-01-01T08:30:05",
+      "html": "ediciones/2027-01-01_138.html",
+      "source_file": "/home/llamiclaw/briefs/historial/2027-01-01_138.json",
+      "tendencias": 7
+    },
     {
       "edicion": 137,
       "numero": "#137",
